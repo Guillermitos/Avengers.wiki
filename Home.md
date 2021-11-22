@@ -1,2 +1,2 @@
-[TextoInstalaciones](Instalaciones)
+[TextoInstalaciones](Instalaciones)  
 Welcome to the Avengers wiki!
